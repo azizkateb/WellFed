@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "be Wellfed \u2014 Healthy Meal Delivery",
+    "description": "Chef-made healthy meals delivered for any lifestyle.",
+    "ogTitle": "be Wellfed \u2014 Healthy Meal Delivery",
+    "ogDescription": "Chef-made healthy meals delivered fresh to your door for any lifestyle."
+  },
+  "language": {
+    "label": "Language",
+    "switchToAr": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+    "switchToEn": "English"
+  },
+  "nav": {
+    "links": [
+      { "href": "#menu", "label": "Our Menu" },
+      { "href": "#makers", "label": "Our story" },
+      { "href": "#how", "label": "How It Works" },
+      { "href": "#recipes", "label": "Pages" }
+    ],
+    "addressLine1": "119 Tanglewood Lane,",
+    "addressLine2": "Gulfport, MS 38923",
+    "menuButton": "Our menu",
+    "toggleMenu": "Toggle menu"
+  },
+  "hero": {
+    "titlePre": "Healthy ",
+    "titleStrong": "Eating,",
+    "titleLine2": "made easy",
+    "features": [
+      "Healthy food cooked on request",
+      "Plant based food no added flavor",
+      "Packed with love and care"
+    ],
+    "order": "Order now",
+    "stampText": "ARTIFICIAL FLAVOUR \u2022 SUGAR \u2022 PRESERVATIVES",
+    "stampNo": "No",
+    "imageAlt": "Delicious meal"
+  },
+  "how": {
+    "title": "How It Works",
+    "steps": [
+      "Choose your meals and extras",
+      "We cook & deliver fresh meal",
+      "Heat & eat in minutes",
+      "Enjoy & Repeat or cancel anytime"
+    ]
+  },
+  "why": {
+    "overline": "FRESH \u2022 HEALTHY \u2022 DELIVERED",
+    "titleEm1": "Meal",
+    "titleStrong": "Delivery",
+    "titleEm2": "for Any Lifestyle",
+    "lead": "Explore our healthy meal delivery options. Build a weekly delivery from any mix of chef-made recipes \u2014 ready whenever you are.",
+    "checklist": [
+      "Paleo",
+      "Vegetarian",
+      "Low & Clean",
+      "Mediterranean",
+      "Gluten-Free",
+      "Pescatarian",
+      "Carb-Conscious",
+      "Fresh & Ready"
+    ],
+    "viewMenu": "View menu",
+    "howItWorks": "How it works",
+    "imageAlt": "Healthy meal bowl"
+  },
+  "menu": {
+    "title": "Our Menu",
+    "viewMenu": "View menu",
+    "order": "Order now",
+    "items": [
+      { "name": "Chicken Fajitas with Guacamole & Cheddar", "tag": "Lunch" },
+      { "name": "Classic Chicken Salad with Croutons & Parmesan", "tag": "Salad" },
+      { "name": "Veggie Lentil Stir-Fry with Roasted Veg", "tag": "Vegan" },
+      { "name": "Moroccan Lamb Tagine with Eggplant & Raisins", "tag": "Dinner" }
+    ]
+  },
+  "makers": {
+    "badgeLabel": "Years",
+    "title1": "Meet Our",
+    "title2": "Makers",
+    "text": "We started in 2011 with a vision to provide a safe and abundant food supply. Our mission is to deliver you delicious and healthy meals so you can spend your time enjoying everything else in life.",
+    "imageAlt": "Our chefs",
+    "stampText": "DELIVERING \u2022 SERVING \u2022 COOKING \u2022 SALADS \u2022 ",
+    "social": { "facebook": "Facebook", "instagram": "Instagram", "twitter": "Twitter" }
+  },
+  "promo": {
+    "titleLine1": "Delicious, Healthy &",
+    "titleLine2": "Affordable Meals Delivered.",
+    "text": "Nutritious food made by real chefs, portioned for your goals, and priced so eating well never feels like a luxury.",
+    "viewMenu": "View menu",
+    "imageAlt": "Healthy meal"
+  },
+  "recipes": {
+    "title": "Our recipe",
+    "items": [
+      { "tag": "Breakfast", "name": "Homemade muesli with oats, dates & berries" },
+      { "tag": "Juice", "name": "Ginger turmeric immune-boosting energy juice" },
+      { "tag": "Fish", "name": "Salmon with burnt tomato sauce recipe" }
+    ]
+  },
+  "footer": {
+    "tagline": "Chef-made healthy meals delivered fresh to your door \u2014 for any lifestyle.",
+    "store": { "appStore": "App Store", "googlePlay": "Google Play" },
+    "cols": [
+      { "title": "Company", "links": ["Home", "Our Story", "How It Works", "Recipes"] },
+      { "title": "Menu", "links": ["Our Menu", "Our Chefs", "Locations", "Pricing"] },
+      { "title": "Support", "links": ["Style Guide", "Licenses", "Changelog", "Contact"] }
+    ],
+    "callToOrder": "Call to order",
+    "phone": "+1 2586 5892",
+    "addressLine1": "132 Tanglewood Lane",
+    "addressLine2": "Suffield, MS 35923",
+    "copyright": "\u00a9 2026 be Wellfed. All rights reserved.",
+    "builtWith": "Built with Next.js + GSAP + Lenis"
+  }
+}
